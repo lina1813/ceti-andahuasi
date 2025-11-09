@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="img/ceti.png">
+  <title>CETI Andahuasi</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="img/ceti.png" alt="Logo" width="40" class="me-2">
+        CETI Andahuasi
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="#niveles">Niveles</a></li>
+          <li class="nav-item"><a class="nav-link" href="#noticias">Noticias</a></li>
+          <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- INICIO -->
+  <section id="inicio" class="inicio d-flex align-items-center text-center text-white">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Bienvenidos al CETI Andahuasi</h1>
+      <p class="lead">Formando estudiantes con valores, compromiso y excelencia.</p>
+      <a href="#nosotros" class="btn btn-warning mt-3">Conócenos</a>
+    </div>
+  </section>
+<!-- Sección Nosotros -->
+<section id="nosotros" class="py-5 bg-white text-center">
+  <div class="container">
+   <h2 class="mb-4" id="nosotros">Nosotros</h2>
+    <p class="mb-4">
+      El <strong>Colegio Estatal CETI Andahuasi</strong> brinda formación integral a los estudiantes del nivel secundario, 
+      promoviendo los valores, la responsabilidad y el amor por el Perú. 
+      Bajo la dirección de la <strong>Mg. Rocío Galindo Santiago</strong>, nuestra institución destaca por su excelencia educativa 
+      y compromiso con la comunidad.
+    </p>
+
+    <!-- Banner debajo del texto principal -->
+    <div class="banner-nosotros mb-5">
+      <img src="img/banner.jpg" alt="Banner CETI Andahuasi" class="img-fluid w-100 rounded shadow-sm">
+    </div>
+
+
+  <!-- Misión, Visión y Logros con Carrusel -->
+<div class="row mt-4">
+  <!-- Misión -->
+  <div class="col-md-4 mb-4">
+    <h4 id="mision">Misión</h4>
+    <p>Formar estudiantes con pensamiento crítico, identidad nacional y compromiso social, capaces de construir un futuro mejor para su comunidad y el país.</p>
+
+    <!-- Carrusel Misión -->
+    <div id="carouselMision" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner rounded shadow-sm">
+        <div class="carousel-item active">
+          <img src="img/mision.jpg" class="d-block w-100" alt="Misión 1">
+        </div>
+        <div class="carousel-item">
+          <img src="img/mision2.jpg" class="d-block w-100" alt="Misión 2">
+        </div>
+        <div class="carousel-item">
+          <img src="img/mision3.jpg" class="d-block w-100" alt="Misión 3">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselMision" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselMision" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Visión -->
+  <div class="col-md-4 mb-4">
+    <h4 id="vision">Visión</h4>
+    <p>Ser un colegio estatal líder en la educación secundaria de la región, reconocido por su excelencia académica y por fomentar la formación en valores.</p>
+
+    <!-- Carrusel Visión -->
+    <div id="carouselVision" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner rounded shadow-sm">
+        <div class="carousel-item active">
+          <img src="img/vision1.jpg" class="d-block w-100" alt="Visión 1">
+        </div>
+        <div class="carousel-item">
+          <img src="img/vision2.jpg" class="d-block w-100" alt="Visión 2">
+        </div>
+        <div class="carousel-item">
+          <img src="img/vision3.jpg" class="d-block w-100" alt="Visión 3">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselVision" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselVision" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Logros -->
+  <div class="col-md-4 mb-4">
+    <h4 id="logros">Logros</h4>
+    <p>Orgullosamente, nuestros estudiantes han logrado ingresar al <strong>COAR Lima Provincias</strong> y representar al colegio en concursos académicos y cívicos.</p>
+
+    <!-- Carrusel Logros -->
+    <div id="carouselLogros" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner rounded shadow-sm">
+        <div class="carousel-item active">
+          <img src="img/coar.jpg" class="d-block w-100" alt="Logros 1">
+        </div>
+        <div class="carousel-item">
+          <img src="img/coar2.jpg" class="d-block w-100" alt="Logros 2">
+        </div>
+      
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselLogros" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselLogros" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</div>
+
+
+
+  <!-- Sección Niveles -->
+<section id="niveles" class="bg-light py-5 text-center">
+  <div class="container">
+    <h2 class="text-primary mb-4">Nivel Educativo</h2>
+    <p class="mb-5">El <strong>CETI Andahuasi</strong> es una institución educativa estatal que ofrece formación integral en el nivel de educación secundaria, desde primero hasta quinto grado, promoviendo los valores, la disciplina y el compromiso ciudadano.</p>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100 border-0">
+          <div class="card-body">
+            <h5 id="primer">Primer y Segundo Grado</h5>
+            <p class="card-text">Etapa de adaptación al nivel secundario, fortaleciendo el aprendizaje y la convivencia escolar con principios de respeto y responsabilidad.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100 border-0">
+          <div class="card-body">
+            <h5 id="tercer">Tercer y Cuarto Grado</h5>
+            <p class="card-text">Consolidación del conocimiento, desarrollo del pensamiento crítico y participación en proyectos educativos y comunitarios.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100 border-0">
+          <div class="card-body">
+            <h5 id="quinto">Quinto Grado</h5>
+            <p class="card-text">Preparación para la vida universitaria y profesional, fortaleciendo la identidad nacional y el compromiso con el país.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ===================== Noticias y Eventos ===================== -->
+<section id="noticias" class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="mb-4 fw-bold text-primary">Noticias y Eventos</h2>
+    <p class="text-muted mb-5">Conoce las actividades más importantes del CETI Andahuasi.</p>
+
+    <div class="row gy-5">
+
+      <!-- ANIVERSARIO INSTITUCIONAL -->
+      <div class="col-md-12">
+        <h4 class="fw-semibold mb-3 text-dark">🏫 Aniversario Institucional</h4>
+        <div id="carouselAniversario" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="img/aniversario2.jpg" class="d-block w-100 rounded-4 shadow" alt="Aniversario 1">
+            </div>
+            <div class="carousel-item">
+              <img src="img/aniversario1.jpg" class="d-block w-100 rounded-4 shadow" alt="Aniversario 2">
+            </div>
+            <div class="carousel-item">
+              <img src="img/aniversario3.jpg" class="d-block w-100 rounded-4 shadow" alt="Aniversario 3">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselAniversario" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselAniversario" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+        <p class="mt-3 text-secondary">Celebramos un año más de compromiso con la educación pública de calidad en Andahuasi.</p>
+      </div>
+
+      <!-- ACTIVIDADES DEPORTIVAS -->
+      <div class="col-md-12">
+        <h4 class="fw-semibold mb-3 text-dark">⚽ Actividades Deportivas</h4>
+        <div id="carouselDeportes" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="img/voley.jpg" class="d-block w-100 rounded-4 shadow" alt="Deportes 1">
+            </div>
+            <div class="carousel-item">
+              <img src="img/futbol.jpg" class="d-block w-100 rounded-4 shadow" alt="Deportes 2">
+            </div>
+            
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselDeportes" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselDeportes" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+        <p class="mt-3 text-secondary">Nuestros estudiantes muestran su talento y espíritu deportivo en diversas competencias.</p>
+      </div>
+
+      <!-- FERIA ESCOLAR -->
+      <div class="col-md-12">
+        <h4 class="fw-semibold mb-3 text-dark">🎪 Feria Escolar</h4>
+        <div id="carouselFeria" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="img/eureka.jpg" class="d-block w-100 rounded-4 shadow" alt="Feria 1">
+            </div>
+            <div class="carousel-item">
+              <img src="img/eureka2.jpg" class="d-block w-100 rounded-4 shadow" alt="Feria 2">
+            </div>
+            <div class="carousel-item">
+              <img src="img/eureka3.jpg" class="d-block w-100 rounded-4 shadow" alt="Feria 3">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselFeria" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselFeria" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+        <p class="mt-3 text-secondary">En la feria escolar, los estudiantes demuestran su creatividad y trabajo en equipo.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ======= GALERÍA FOTOGRÁFICA ======= -->
+<section id="galeria" class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="mb-4" id="galeria">GALERÍA</h2>
+    <p class="text-muted mb-4">Momentos destacados del CETI Andahuasi</p>
+
+    <div class="row g-3">
+      <div class="col-md-4 col-sm-6">
+        <img src="img/galeria1.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Aniversario Institucional">
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <img src="img/galeria2.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Feria Escolar">
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <img src="img/galeria3.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Actividades Deportivas">
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <img src="img/galeria4.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="COAR Ingresantes">
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <img src="img/galeria5.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Danzas">
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <img src="img/galeria6.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Logros Académicos">
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <img src="img/galeria7.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Logros Académicos">
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <img src="img/galeria8.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Logros Académicos">
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <img src="img/galeria9.jpg" class="img-fluid rounded shadow-sm gallery-img" alt="Logros Académicos">
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox personalizado -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <span class="prev">&#10094;</span>
+    <img class="lightbox-content" id="lightbox-img">
+    <span class="next">&#10095;</span>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="py-5">
+  <div class="container text-center">
+    <h2 class="text-primary mb-4">Contacto</h2>
+    <p>📍 CALLE "LOS EMPLEADOS"-SECTOR 5-S/N-ANDAHUASI</p>
+    <p>✉️ cetiandahuasi@hotmail.com</p>
+    <p>📞 +51 997 304 694</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-primary text-white text-center py-3">
+  <p class="mb-0">&copy; 2025 CETI Andahuasi | Todos los derechos reservados</p>
+</footer>
+
+<!-- Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- ===== Script del Lightbox con Flechas ===== -->
+<script>
+const images = document.querySelectorAll('.gallery-img');
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+const closeBtn = document.querySelector('.close');
+const nextBtn = document.querySelector('.next');
+const prevBtn = document.querySelector('.prev');
+
+let currentIndex = 0;
+
+// Mostrar lightbox al hacer clic
+images.forEach((img, index) => {
+  img.addEventListener('click', () => {
+    lightbox.style.display = 'flex';
+    lightboxImg.src = img.src;
+    currentIndex = index;
+  });
+});
+
+// Cerrar
+closeBtn.addEventListener('click', () => {
+  lightbox.style.display = 'none';
+});
+
+// Navegación con flechas
+nextBtn.addEventListener('click', () => {
+  currentIndex = (currentIndex + 1) % images.length;
+  lightboxImg.src = images[currentIndex].src;
+});
+
+prevBtn.addEventListener('click', () => {
+  currentIndex = (currentIndex - 1 + images.length) % images.length;
+  lightboxImg.src = images[currentIndex].src;
+});
+
+// Cerrar al hacer clic fuera
+lightbox.addEventListener('click', (e) => {
+  if (e.target === lightbox) {
+    lightbox.style.display = 'none';
+  }
+});
+</script>
